@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Nehara Malkin, Unity technical artist. Showreel and selected work in shaders, real-time VFX, lighting and game UI.">
+<meta name="theme-color" content="#0b1420">
+<meta name="robots" content="noindex">
+<title>Nehara Malkin | Unity Technical Artist</title>
+<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="lumen.css">
+<link rel="stylesheet" href="water.css">
+<script src="focus.js" defer></script>
+<script src="lumen.js" defer></script>
+<script src="fx.js" defer></script>
+<script src="water-bg.js" defer></script>
+<script src="water.js" defer></script>
+</head>
+<body>
+<canvas class="water" aria-hidden="true"></canvas>
+<div class="room-light" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="wrap hud">
+  <a class="brand px" href="#main">Nehara Malkin</a>
+  <nav aria-label="Main navigation" class="px">
+    <a href="#work">Work</a>
+    <a href="#effects">Effects</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- Opening + reel -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="px kicker">Unity Technical Artist</p>
+      <h1 id="hero-title"><span class="beat first">I shape how games <em>feel</em></span> <span class="beat then">through shaders, light and UI.</span></h1>
+      <p class="hero-intro">I’m a technical artist and storyteller with a background in cinematography. Working behind the camera taught me to pair an artistic eye with technical problem-solving; editing podcasts taught me to shape an experience through pacing. In games, that feeling guides my choices in shaders, lighting, real-time effects and UI.</p>
+    </div>
+
+    <figure class="reel">
+      
+      <div class="screen lit">
+        <div class="reel-stage" data-reel="1214613807">
+          <img src="media/reel-still.webp" width="1180" height="664" alt="" fetchpriority="high">
+          <button class="play px" type="button"><span aria-hidden="true">▶</span> Play showreel</button>
+        </div>
+      </div>
+      <figcaption class="px">
+        <span>Showreel · personal &amp; team projects</span>
+        <a href="https://vimeo.com/1214613807" target="_blank" rel="noopener">Watch on Vimeo ↗</a>
+      </figcaption>
+    </figure>
+
+    <nav class="select" aria-label="Selected work">
+      <p class="px label">Selected work</p>
+      <ol>
+        <li><a href="#comixzone"><span class="px n">01</span><span class="t">ComixZone Remake</span><span class="r">Team · ink-reveal shader, particles</span></a></li>
+        <li><a href="#memory-express"><span class="px n">02</span><span class="t">The Memory Express</span><span class="r">Solo · lighting, materials, atmosphere</span></a></li>
+        <li><a href="#paw-noir"><span class="px n">03</span><span class="t">Paw Noir</span><span class="r">Solo prototype · 2D, sprite animation</span></a></li>
+      </ol>
+    </nav>
+  </div>
+  
+</section>
+
+<!-- Work: three equal cabinets -->
+<section class="wrap work" id="work" aria-labelledby="work-title">
+  <h2 id="work-title" class="section-title"><span class="px">Selected work</span>Work</h2>
+  <p class="px float-hint">Everything here floats. Grab a card and throw it.</p>
+
+  <div class="stages">
+    <article class="stage s-cyan" id="comixzone" aria-labelledby="cz-title">
+      <div class="stage-media lit"><img src="media/comix.webp" width="1420" height="799" loading="lazy" alt="Gameplay inside a comic panel: the hero faces a cloaked enemy while a yellow caption box asks “What the…? Where am I?”"></div>
+      <div class="stage-copy">
+        <p class="px tag">01 · Team project</p>
+        <h3 id="cz-title">ComixZone Remake</h3>
+        <p><strong>My part:</strong> an ink-reveal effect that draws the 3D scene onto the page, built in Shader Graph with targeted custom HLSL functions, plus the particle work around it.</p>
+        <p class="small">The tutorial prompts live inside the comic world; the rest of the UI runs on a standard Unity Canvas.</p>
+        <a class="btn px" href="https://amitr.itch.io/comixzone-remake" target="_blank" rel="noopener">Prototype download ↗</a>
+      </div>
+    </article>
+
+    <article class="stage s-pink" id="memory-express" aria-labelledby="me-title">
+      <div class="stage-media lit"><img src="media/memory-white-room.webp" width="960" height="540" loading="lazy" alt="A hooded figure stands in an endless white space, facing a lone door"></div>
+      <div class="stage-copy">
+        <p class="px tag">02 · Solo project</p>
+        <h3 id="me-title">The Memory Express</h3>
+        <p>A narrative third-person puzzle game: a white void and a single door lead onto a night train, and into a missing memory. Lighting and materials set the mood and quietly steer where you look.</p>
+        <a class="btn px" href="https://nirishki.itch.io/the-memory-express" target="_blank" rel="noopener">Gameplay preview ↗</a>
+      </div>
+    </article>
+
+    <article class="stage s-sun" id="paw-noir" aria-labelledby="pn-title">
+      <div class="stage-media lit"><img src="media/paw.webp" width="900" height="506" loading="lazy" alt="The small orange character walks past a lit shopfront in a monochrome city"></div>
+      <div class="stage-copy">
+        <p class="px tag">03 · Solo prototype</p>
+        <h3 id="pn-title">Paw Noir</h3>
+        <p>A 2D platformer: a monochrome city and one missing orange cat. I designed and built the prototype in Unity, including the sprite animation.</p>
+        <a class="btn px" href="https://nirishki.itch.io/paw-noir" target="_blank" rel="noopener">Play on itch.io ↗</a>
+      </div>
+    </article>
+  </div>
+
+</section>
+
+<!-- Effects: one tile per effect.
+     For each tile fill:
+       data-video   short silent MP4 loop, e.g. media/fx/ink-reveal.mp4 (plays only while on screen)
+       data-poster  still frame for the clip, e.g. media/fx/ink-reveal.jpg
+       data-build   optional: path to a Unity Web build's index.html; "Try the effect" appears only if it exists
+     Tiles marked data-placeholder stay hidden on the public page until they have a clip or poster.
+     Add ?draft to the URL (lumen.html?draft) to see the empty slots and where their files go. -->
+<section class="wrap fx-section" id="effects" aria-labelledby="fx-title">
+  <h2 id="fx-title" class="section-title"><span class="px">Real-time effects</span>Effects</h2>
+  <p class="fx-intro">Individual effects up close: what each one had to do, and how I approached it.</p>
+
+  <div class="fx-grid">
+    <article class="fx" data-fx data-video="" data-poster="" data-build="" data-label="Ink reveal effect" data-slot="media/fx/ink-reveal.mp4">
+      <div class="fx-media"></div>
+      <div class="fx-copy">
+        <p class="px tag">ComixZone Remake · Shader Graph + HLSL</p>
+        <h3>Ink reveal</h3>
+        <p><span class="px k">Challenge</span> Keeping the toon outline crisp while the reveal is still drawing the scene in, so each panel feels inked by hand rather than faded in.</p>
+      </div>
+    </article>
+
+    <article class="fx" data-fx data-placeholder data-video="" data-poster="" data-build="" data-label="Effect 02" data-slot="media/fx/effect-02.mp4">
+      <div class="fx-media"></div>
+      <div class="fx-copy">
+        <p class="px tag">Project · Tools</p>
+        <h3>Effect name</h3>
+        <p><span class="px k">Challenge</span> One sentence on what this effect had to do.</p>
+      </div>
+    </article>
+
+    <article class="fx" data-fx data-placeholder data-video="" data-poster="" data-build="" data-label="Effect 03" data-slot="media/fx/effect-03.mp4">
+      <div class="fx-media"></div>
+      <div class="fx-copy">
+        <p class="px tag">Project · Tools</p>
+        <h3>Effect name</h3>
+        <p><span class="px k">Challenge</span> One sentence on what this effect had to do.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- In development -->
+<section class="wrap dev" id="in-development" aria-labelledby="dev-title">
+  <h2 id="dev-title" class="section-title"><span class="px">Work in progress</span>In development</h2>
+  <div class="dev-grid">
+    <article>
+      <p class="px tag">Team project</p>
+      <h3>MarketPocalypse</h3>
+      <p>A supermarket that turns hostile when time runs out. I’m working on UI, lighting and effects.</p>
+      <!-- Later: two approved frames from the same camera, normal vs. emergency. -->
+    </article>
+    <article>
+      <p class="px tag">Working title · Team of three</p>
+      <h3>Comix</h3>
+      <p>An original 2.5D roguelike. My roles: tech art, UI and narrative design, shaping how the story reveals itself through play.</p>
+    </article>
+  </div>
+</section>
+
+<!-- About + contact -->
+<section class="wrap about" id="about" aria-labelledby="about-title">
+  <div>
+    <h2 id="about-title" class="section-title"><span class="px">About</span>From camera to <em>engine</em></h2>
+  </div>
+  <div class="about-copy">
+    <p>Before games I worked behind the camera and in the edit: cinematography taught me where to put the light and the eye, and podcast editing taught me how much pacing changes the way something feels. In Unity I bring both to shaders, lighting, real-time effects and UI, starting from the player’s experience and working back to the tech.</p>
+    <div class="contact" id="contact">
+      <p class="px label">Get in touch</p>
+      <a class="mail" href="mailto:neharamalkin@gmail.com">neharamalkin@gmail.com</a>
+      <a class="btn px" href="https://vimeo.com/1214613807" target="_blank" rel="noopener">Showreel on Vimeo ↗</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap foot px">
+  <span>Nehara Malkin · Unity Technical Art</span>
+  <a href="#main">Back to top ↑</a>
+</footer>
+</body>
+</html>

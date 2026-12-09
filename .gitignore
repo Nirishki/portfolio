@@ -1,0 +1,31 @@
+# internal working notes and local tool settings stay off GitHub
+CLAUDE_PORTFOLIO_BRIEF.md
+.claude/
+
+# Only the live site goes to GitHub. Every other file in site/ (design drafts:
+# original, paper, focus, light, play, arcade, retro, cyber, lumen, jelly...)
+# stays on this computer for comparison and is never uploaded.
+site/*
+!site/index.html
+!site/lumen.css
+!site/water.css
+!site/focus.js
+!site/lumen.js
+!site/fx.js
+!site/water-bg.js
+!site/water.js
+!site/media/
+!site/fonts/
+site/fonts/*
+!site/fonts/fraunces.woff2
+!site/fonts/fraunces-italic.woff2
+!site/fonts/fraunces-OFL.txt
+!site/fonts/bricolage.woff2
+!site/fonts/bricolage-OFL.txt
+!site/fonts/ibm-plex-mono.woff2
+!site/fonts/ibm-plex-mono-OFL.txt
+
+# system files
+Thumbs.db
+desktop.ini
+.DS_Store

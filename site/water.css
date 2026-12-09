@@ -1,0 +1,62 @@
+/* Water: refined retro on top of lumen.css.
+   A dark pixel-art sea with ordered dithering (water-bg.js) under Lumen's warm cursor lamp;
+   serious type (Fraunces for headings, the system sans for reading, Plex Mono for labels);
+   quiet dark cards with a hairline edge and a small hard pixel shadow that grows when a card
+   is lifted (water.js). Pixels stay in the water and in a few small details. */
+@font-face{font-family:"Fraunces";src:url("fonts/fraunces.woff2") format("woff2");font-style:normal;font-weight:300 800;font-display:swap}
+@font-face{font-family:"Fraunces";src:url("fonts/fraunces-italic.woff2") format("woff2");font-style:italic;font-weight:300 800;font-display:swap}
+
+:root{
+  --display:"Fraunces",Georgia,"Times New Roman",serif;
+  --bg:#0b1420;
+  --card:#0f161d;
+  --hair:#223040;
+  --hair-2:#33465a;
+  --gold:#e9c98f;
+  --shade:rgb(2 6 12 / .55);
+  --sx:10px;--sy:12px;      /* set per card by water.js; drawn smaller below */
+}
+body{background:#0b1420}
+/* text on the sea: a soft dark edge keeps it crisp over the brighter pixels */
+main,.hud,.foot{text-shadow:0 0 3px #0b1420,0 1px 2px #0b1420}
+.stage,.fx,.dev-grid article,.play{text-shadow:none}
+
+canvas.water{position:fixed;left:0;top:0;z-index:0;pointer-events:none;display:block;image-rendering:pixelated;image-rendering:crisp-edges}
+canvas.water:not(.on){display:none}
+
+/* type: serif headings, set with restraint */
+.brand{font-weight:600;letter-spacing:-.01em}
+.hero h1{text-transform:none;font-weight:500;font-size:clamp(2.6rem,5vw,4.6rem);line-height:.98;letter-spacing:-.025em;font-variation-settings:"opsz" 144}
+.hero h1 .first{color:var(--ink)}
+.hero h1 .first em{font-style:italic;font-weight:400;color:var(--gold)}
+.hero h1 .then{font-family:var(--body);font-weight:400;font-size:max(.36em,1.15rem);line-height:1.35;letter-spacing:0;color:var(--muted);margin-top:.9em}
+.section-title{text-transform:none;font-weight:500;letter-spacing:-.02em;line-height:1;font-variation-settings:"opsz" 144}
+.section-title em{font-style:italic;font-weight:400;color:var(--gold)}
+.stage-copy h3,.fx-copy h3,.dev-grid h3{font-weight:600;letter-spacing:-.01em}
+.mail{font-weight:500;letter-spacing:-.01em}
+
+/* pixel details: a square bullet on labels */
+.section-title .px::before,.kicker::before,.select .label::before{
+  content:"";display:inline-block;width:6px;height:6px;margin-right:.6em;vertical-align:.12em;background:var(--teal)}
+
+/* cards: quiet, square, hairline edge, small hard pixel shadow */
+.screen,.stage,.fx,.dev-grid article{
+  border:1px solid var(--hair);border-radius:2px;
+  box-shadow:calc(var(--sx) * .55) calc(var(--sy) * .55) 0 var(--shade)}
+.screen{overflow:hidden}
+.stage:hover{border-color:var(--hair-2);box-shadow:calc(var(--sx) * .55) calc(var(--sy) * .55) 0 var(--shade)}
+.dev-grid article{background:var(--card);padding:1.2rem 1.4rem 1.4rem;border-left:1px solid var(--hair)}
+.fx--text{border:1px solid var(--hair);border-left:3px solid var(--gold)}
+
+/* floating pieces */
+.floaty{position:relative}
+.grab{cursor:grab}
+.grab a,.grab button{cursor:pointer}
+.grab img{-webkit-user-drag:none;user-select:none}
+.grab.dragging{z-index:20;cursor:grabbing;border-color:var(--hair-2)}
+.grab.dragging *{cursor:grabbing!important}
+.grab.adrift{z-index:15}
+html.is-dragging,html.is-dragging *{user-select:none}
+
+.float-hint{margin:.9rem 0 0;color:var(--teal)}
+@media (hover:none),(pointer:coarse),(prefers-reduced-motion:reduce){.float-hint{display:none}}
